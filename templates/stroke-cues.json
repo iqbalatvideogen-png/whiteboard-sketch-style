@@ -1,0 +1,9 @@
+[
+  {"gid": "desk", "by": 2.0},
+  {"gid": "worker", "by": 3.6},
+  {"gid": "label", "by": 8.2},
+  {"gid": "break", "by": 12.8},
+  {"gid": "slot", "by": 13.6},
+  {"gid": "loop", "by": 17.2},
+  {"gid": "repeat", "by": 19.5}
+]
